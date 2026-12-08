@@ -15,9 +15,10 @@ metadata:
 # Merge changes into `main`
 
 This skill applies only to the `leetcode` crate (`Cargo.toml`, package
-`leetcode`) whose `origin` remote is `https://github.com/Papsanly/leetcode`.
-If `git remote get-url origin` prints anything else, stop: this workflow is
-not for that repository.
+`leetcode`) whose `origin` remote is `https://github.com/papsanly/leetcode`.
+Compare the full URL from `git remote get-url origin` ignoring ASCII case:
+GitHub owner and repository names are case-insensitive. If anything other
+than capitalization differs, stop before fetching or pushing.
 
 ## Ground rules
 
